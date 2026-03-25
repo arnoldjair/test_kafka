@@ -1,0 +1,11 @@
+### Create a new User
+# This request will publish a User message to the users-topic in Kafka
+POST http://localhost:8082/api/users
+Content-Type: application/json
+
+{
+  "id": "1001",
+  "firstName": "Arnold",
+  "lastName": "Jimenez",
+  "email": "arnoldjair@gmail.com"
+}

@@ -1,0 +1,15 @@
+# IDEs
+.vscode/
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# Archives
+*.rar
+*.zip
+*.tar.gz
+
+# System files
+.DS_Store
+Thumbs.db
